@@ -66,6 +66,13 @@
       ],
       matchUpdateTypes: ["major"],
     },
+    {
+      description: "Next.js publishes a shorthand repository URL (`vercel/next.js`) that `monorepo:nextjs` does not match",
+      groupName: "nextjs monorepo",
+      groupSlug: "nextjs-monorepo",
+      matchDatasources: ["npm"],
+      matchPackageNames: ["next", "@next/**", "eslint-config-next"],
+    },
   ],
   reviewers: ["ykzts"],
   dependencyDashboard: {
