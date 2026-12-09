@@ -73,6 +73,18 @@
       matchDatasources: ["npm"],
       matchPackageNames: ["next", "@next/**", "eslint-config-next"],
     },
+    {
+      description: "Oxlint and Oxfmt are released together from the oxc repository, but the built-in `oxlint` group does not include Oxfmt",
+      groupName: "oxc monorepo",
+      groupSlug: "oxc-monorepo",
+      matchDatasources: ["npm"],
+      matchPackageNames: [
+        "oxlint",
+        "@oxlint/plugins",
+        "eslint-plugin-oxlint",
+        "oxfmt",
+      ],
+    },
   ],
   reviewers: ["ykzts"],
   dependencyDashboard: {
